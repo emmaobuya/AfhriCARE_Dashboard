@@ -54,7 +54,7 @@ REFRESH_SECONDS <- 900          # re-pull from REDCap every 15 minutes
 
 # 12-day fieldwork window (used as the default date filter and "Day x of 12")
 FIELD_START <- as.Date("2026-11-16")
-FIELD_DAYS  <- 12
+FIELD_DAYS  <- 18
 FIELD_END   <- FIELD_START + FIELD_DAYS - 1
 
 # The 5 Round 2 hospitals (Luweero is excluded). Names must match the REDCap
